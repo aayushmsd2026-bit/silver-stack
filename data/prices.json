@@ -1,20 +1,24 @@
 {
- "source": "FENEGOSIDA",
- "date": "2026-11-27",
+ "source": "Ashesh (FENEGOSIDA rate)",
+ "date": "2026-11-29",
  "gold": {
-  "tola": 246100.0,
-  "g10": 210990.0,
-  "prevTola": 242800.0
+  "tola": 248100,
+  "g10": 212705,
+  "prevTola": 246100.0
  },
  "silver": {
-  "tola": 3195.0,
-  "g10": 2739.5,
-  "prevTola": 3075.0
+  "tola": 3215,
+  "g10": 2756,
+  "prevTola": 3195.0
  },
  "intl": {
   "xau": 3650.0,
   "xag": 43.23,
-  "usdnpr": 149.08
+  "usdnpr": 148.83775869
  },
- "fetchedAt": "2026-11-28T01:29:12+00:00"
+ "fetchedAt": "2026-11-29T10:34:52+00:00",
+ "warnings": [
+  "fenegosida: HTTP Error 522: <none>",
+  "hamropatro: HTTP Error 403: Forbidden"
+ ]
 }
